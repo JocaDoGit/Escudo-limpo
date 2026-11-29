@@ -6,7 +6,7 @@ e remove avisos de "desative o adblock".
 ## Instalar
 1. Descompacte o `.zip`.
 2. Abra `chrome://extensions` e ative o **Modo do desenvolvedor**.
-3. **Carregar sem compactação** → selecione a pasta `anti-adblock-wall`.
+3. **Carregar sem compactação** → selecione a pasta `escudo limpo`.
 4. Fixe o ícone 🧩 → 📌.
 
 Ao atualizar de uma versão anterior: **Remover** a antiga e carregar a nova
